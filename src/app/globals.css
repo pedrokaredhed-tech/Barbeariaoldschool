@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0806;
+  --surface: #16120c;
+  --surface-2: #1d1712;
+  --foreground: #f6f1e7;
+  --muted: #b4a894;
+  --border: #2c2419;
+  --gold: #d4a03c;
+  --gold-2: #f0c874;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-gold-2: var(--gold-2);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.pill-link {
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  padding: 0.4rem 1rem;
+  font-size: 0.875rem;
+  color: var(--foreground);
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.pill-link:hover {
+  background: var(--surface-2);
+  border-color: #3b2f1c;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, var(--gold-2), var(--gold));
+  color: #221604;
+  padding: 0.85rem 1.8rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: 0 8px 24px -8px rgba(212, 160, 60, 0.55);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px -8px rgba(212, 160, 60, 0.65);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  padding: 0.8rem 1.7rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.btn-outline:hover {
+  background: var(--surface-2);
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+
+.card {
+  position: relative;
+  background: linear-gradient(165deg, var(--surface), var(--surface-2));
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  border-color: rgba(240, 200, 116, 0.4);
+  box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.7);
+}
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.9rem;
+  background: linear-gradient(150deg, rgba(212, 160, 60, 0.24), rgba(212, 160, 60, 0.08));
+  border: 1px solid rgba(240, 200, 116, 0.2);
+  color: var(--gold-2);
+  flex-shrink: 0;
+}
+
+.icon-badge-lg {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1.25rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 0.35rem 0.9rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+}
+
+.hero-glow {
+  position: relative;
+  background:
+    radial-gradient(60% 55% at 75% 10%, rgba(212, 160, 60, 0.22), transparent 70%),
+    radial-gradient(45% 40% at 10% 80%, rgba(212, 160, 60, 0.1), transparent 70%),
+    linear-gradient(180deg, #08060a 0%, var(--background) 60%, var(--background) 100%);
+}
+
+.section-texture {
+  position: relative;
+}
+
+.section-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(60% 60% at 50% 40%, black, transparent);
+  pointer-events: none;
+}
