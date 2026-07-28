@@ -5,15 +5,15 @@ export function ClubSection() {
   const { club } = barbershop;
 
   return (
-    <section id="clube" className="section-texture bg-surface py-20">
-      <div className="relative mx-auto max-w-4xl px-6">
-        <div className="card overflow-hidden border-gold/30 p-8 sm:p-12">
-          <div className="flex flex-wrap items-start justify-between gap-6">
+    <section id="clube" className="section-texture bg-surface py-14 sm:py-20">
+      <div className="relative mx-auto max-w-4xl px-4 sm:px-6">
+        <div className="card overflow-hidden border-gold/30 p-6 sm:p-8 md:p-12">
+          <div className="flex flex-col gap-6 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between">
             <div>
               <span className="eyebrow">
                 <StarIcon className="h-3.5 w-3.5" /> Assinatura
               </span>
-              <h2 className="font-display mt-4 text-3xl text-foreground sm:text-4xl">
+              <h2 className="font-display mt-4 text-2xl text-foreground sm:text-3xl md:text-4xl">
                 {club.name}
               </h2>
               <p className="mt-2 text-muted">
@@ -21,13 +21,13 @@ export function ClubSection() {
               </p>
             </div>
 
-            <div className="text-right">
-              <div className="flex items-baseline gap-1 justify-end">
+            <div className="sm:text-right">
+              <div className="flex items-baseline gap-1 sm:justify-end">
                 <span className="text-sm text-muted">a partir de</span>
               </div>
-              <div className="flex items-baseline gap-1 justify-end">
-                <span className="font-display text-2xl text-gold-2">R$</span>
-                <span className="font-display text-5xl text-gold-2">{club.priceFrom}</span>
+              <div className="flex items-baseline gap-1 sm:justify-end">
+                <span className="font-display text-xl text-gold-2 sm:text-2xl">R$</span>
+                <span className="font-display text-4xl text-gold-2 sm:text-5xl">{club.priceFrom}</span>
                 <span className="text-muted">{club.pricePeriod}</span>
               </div>
               {club.limitedSpots && (

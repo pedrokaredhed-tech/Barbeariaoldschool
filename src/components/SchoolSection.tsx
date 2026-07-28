@@ -4,9 +4,9 @@ import { GraduationIcon } from "./icons";
 
 export function SchoolSection() {
   return (
-    <section id="escola" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="escola" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <div className="card grid overflow-hidden md:grid-cols-2 md:items-stretch">
-        <div className="relative h-56 md:h-full">
+        <div className="relative h-48 sm:h-56 md:h-full">
           <Image
             src="/images/ambiente.jpg"
             alt="Ambiente de formação da Escola de Barbeiros Old School"
@@ -15,7 +15,7 @@ export function SchoolSection() {
             className="object-cover"
           />
         </div>
-        <div className="flex flex-col justify-center p-8 sm:p-12">
+        <div className="flex flex-col justify-center p-6 sm:p-8 md:p-12">
           <span className="icon-badge">
             <GraduationIcon className="h-5 w-5" />
           </span>

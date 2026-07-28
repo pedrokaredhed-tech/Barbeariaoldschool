@@ -5,7 +5,7 @@ import { PinIcon, ClockIcon, InstagramIcon, WhatsappIcon } from "./icons";
 export function Footer() {
   return (
     <footer id="contato" className="border-t border-border bg-surface">
-      <div className="mx-auto max-w-6xl px-6 py-16">
+      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-3">

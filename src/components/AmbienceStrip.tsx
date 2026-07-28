@@ -10,7 +10,7 @@ const items = [
 export function AmbienceStrip() {
   return (
     <section className="border-y border-border bg-surface">
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-6 py-10 sm:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-4 py-8 sm:px-6 sm:py-10 sm:grid-cols-4">
         {items.map(({ icon: Icon, label }) => (
           <div key={label} className="flex flex-col items-center gap-3 text-center">
             <span className="icon-badge">

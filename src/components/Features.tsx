@@ -11,7 +11,7 @@ const iconMap = {
 
 export function Features() {
   return (
-    <section id="servicos" className="mx-auto max-w-6xl px-6 py-20">
+    <section id="servicos" className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-2xl text-center">
         <span className="eyebrow">O que fazemos</span>
         <h2 className="font-display mt-4 text-3xl text-foreground sm:text-4xl">
